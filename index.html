@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reserva Fácil — Case de sistema de reservas e hospedagem</title>
+<meta name="description" content="Case de portfólio: sistema web responsivo para reservas, perfis, pagamentos, histórico e ocupação de hospedagem.">
+<meta name="theme-color" content="#2563eb">
+<style>
+:root{--blue:#2563eb;--dark:#17355d;--muted:#64748b;--line:#cfe0f6;--soft:#eff6ff;--green:#0f9f79;--gold:#f6ae2d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--dark);background:#f7fbff;line-height:1.55}
+a{text-decoration:none;color:inherit}.wrap{width:min(1160px,calc(100% - 36px));margin:auto}.nav{position:sticky;top:0;z-index:20;background:#f7fbfff2;backdrop-filter:blur(16px);border-bottom:1px solid #dbeafe}.navin{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:950;color:var(--blue);font-size:1.1rem}.navlinks{display:flex;align-items:center;gap:10px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:13px;font-weight:900;border:1px solid var(--line)}.btn.primary{background:var(--blue);color:white;border-color:var(--blue);box-shadow:0 8px 22px #2563eb28}.btn.secondary{background:white;color:var(--blue)}
+.hero{padding:70px 0 56px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);align-items:center;gap:54px}.eyebrow{display:inline-flex;padding:7px 11px;border-radius:999px;background:#e7f1ff;color:var(--blue);font-weight:900;font-size:.77rem;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(2.5rem,5.2vw,5rem);line-height:.98;margin:20px 0 20px;letter-spacing:-.055em}.hero p{font-size:1.18rem;color:#52647d;max-width:650px}.hero-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:28px}.hero-art{background:white;border:1px solid var(--line);border-radius:32px;padding:35px;box-shadow:0 28px 70px #1f5fa91a}.hero-art img{width:100%;display:block}.credentials{margin-top:16px;border-radius:15px;background:var(--soft);padding:13px 15px;color:#536b89;font-size:.87rem}.credentials b{color:var(--dark)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:72px}.stat{background:white;border:1px solid var(--line);border-radius:18px;padding:20px}.stat strong{display:block;font-size:1.4rem;color:var(--blue)}.stat span{color:var(--muted);font-size:.9rem}
+section{padding:70px 0}.section-head{max-width:760px;margin-bottom:32px}.section-head small{font-weight:950;color:var(--blue);letter-spacing:.08em}.section-head h2{font-size:clamp(2rem,4vw,3.3rem);letter-spacing:-.04em;line-height:1.05;margin:9px 0 14px}.section-head p{color:var(--muted);font-size:1.05rem}
+.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{background:white;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 12px 30px #255ca80b}.panel h3{margin:0 0 10px}.panel p{color:var(--muted);margin:0}.panel.solution{background:linear-gradient(145deg,#174fbd,#2587ee);color:white;border:0}.panel.solution p{color:#e7f3ff}
+.gallery{display:grid;gap:28px}.shot{background:#eaf2fb;border:1px solid var(--line);border-radius:26px;padding:18px;overflow:hidden}.shot img{width:100%;display:block;border-radius:15px;box-shadow:0 14px 38px #0d376526}.shot-copy{display:flex;justify-content:space-between;gap:20px;align-items:end;padding:18px 5px 2px}.shot-copy h3{margin:0;font-size:1.35rem}.shot-copy p{margin:5px 0 0;color:var(--muted)}.mobile-row{display:grid;grid-template-columns:minmax(260px,.65fr) 1.35fr;gap:28px;align-items:center}.mobile-shot{max-width:390px;margin:auto}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{padding:20px;border-radius:18px;border:1px solid var(--line);background:white}.feature b{display:block;margin-bottom:5px}.feature span{font-size:.9rem;color:var(--muted)}
+.tech{background:#102e55;color:white}.tech .section-head p{color:#c7d8ee}.tech-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:22px}.tech-card{padding:27px;border:1px solid #ffffff24;border-radius:22px;background:#ffffff0b}.tech-card h3{margin-top:0}.tech-card p,.tech-card li{color:#d6e3f3}.tech-card code{color:#fff4ba}
+.final{padding:90px 0;text-align:center}.final .box{background:white;border:1px solid var(--line);border-radius:30px;padding:48px 30px;box-shadow:0 25px 70px #174fbd10}.final h2{font-size:clamp(2rem,4vw,3.5rem);letter-spacing:-.04em;margin:0 0 12px}.final p{color:var(--muted);max-width:680px;margin:0 auto 25px}
+footer{border-top:1px solid var(--line);padding:30px 0 45px;color:var(--muted);font-size:.88rem}
+@media(max-width:850px){.navlinks .secondary{display:none}.hero{grid-template-columns:1fr;padding-top:42px}.hero-art{max-width:560px;margin:auto}.stats{grid-template-columns:1fr 1fr}.problem-grid,.tech-grid,.mobile-row{grid-template-columns:1fr}.features{grid-template-columns:1fr 1fr}.mobile-shot{max-width:330px}.shot-copy{display:block}}
+@media(max-width:560px){.wrap{width:min(100% - 24px,1160px)}.navin{height:62px}.hero{gap:30px}.hero h1{font-size:2.65rem}.hero p{font-size:1rem}.hero-art{padding:22px}.stats{grid-template-columns:1fr 1fr}.stat{padding:16px}.features{grid-template-columns:1fr}.shot{padding:9px}.shot-copy{padding:14px 6px 5px}section{padding:52px 0}.final{padding:55px 0}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap navin"><a class="brand" href="#">Reserva Fácil</a><div class="navlinks"><a class="btn secondary" href="#case">Ver o case</a><a class="btn primary" href="demo/">Abrir demo</a></div></div></nav>
+<main>
+<div class="wrap hero">
+  <div>
+    <span class="eyebrow">Case de portfólio · Sistema web responsivo</span>
+    <h1>Reservas e hospedagem sem planilhas espalhadas.</h1>
+    <p>Uma demonstração funcional criada para transformar reservas, perfis, pagamentos, saldos, histórico e ocupação em um único fluxo administrativo claro.</p>
+    <div class="hero-actions"><a class="btn primary" href="demo/">Explorar a demonstração</a><a class="btn secondary" href="#telas">Ver as telas</a></div>
+    <div class="credentials"><b>Acesso da demo:</b> documento <b>000.000.000-00</b> · senha <b>demo2026</b>. Todos os dados são fictícios.</div>
+  </div>
+  <div class="hero-art"><img src="assets/reserva-facil-brand.png" alt="Marca Reserva Fácil"></div>
+</div>
+<div class="wrap stats">
+  <div class="stat"><strong>4 visões</strong><span>Linha do tempo, grade, reservas e fichas</span></div>
+  <div class="stat"><strong>3 idiomas</strong><span>Português, espanhol e inglês</span></div>
+  <div class="stat"><strong>Desktop + mobile</strong><span>Interface responsiva para uso real</span></div>
+  <div class="stat"><strong>Dados fictícios</strong><span>Demo pública separada do projeto de origem</span></div>
+</div>
+<section id="case"><div class="wrap">
+  <div class="section-head"><small>O PROBLEMA E A SOLUÇÃO</small><h2>Do processo espalhado para uma operação organizada.</h2><p>O case nasceu da experiência de estruturar um fluxo real de hospedagem. A versão pública preserva a lógica do produto, mas usa identidade própria e conteúdo totalmente fictício.</p></div>
+  <div class="problem-grid">
+    <article class="panel"><h3>Antes</h3><p>Reservas, pagamentos, dependentes, ocorrências, histórico e disponibilidade podem acabar distribuídos entre planilhas, mensagens e anotações. Isso dificulta busca, conferência financeira e visão de ocupação.</p></article>
+    <article class="panel solution"><h3>Reserva Fácil</h3><p>Uma interface única para consultar disponibilidade, criar e editar reservas, acompanhar pagamentos e saldos, acessar fichas e históricos e navegar pela ocupação de cada acomodação.</p></article>
+  </div>
+</div></section>
+<section id="telas"><div class="wrap">
+  <div class="section-head"><small>TELAS REAIS DA DEMONSTRAÇÃO</small><h2>O produto fala antes do texto.</h2><p>As imagens abaixo foram capturadas diretamente da aplicação executando no navegador.</p></div>
+  <div class="gallery">
+    <article class="shot"><img src="assets/case/01-login-desktop.png" alt="Tela de login do Reserva Fácil"><div class="shot-copy"><div><h3>Entrada clara para a demonstração</h3><p>Identidade própria, idiomas e credenciais de teste visíveis para reduzir atrito de quem avalia o portfólio.</p></div></div></article>
+    <article class="shot"><img src="assets/case/03-timeline-desktop.png" alt="Linha do tempo das acomodações"><div class="shot-copy"><div><h3>Linha do tempo de ocupação</h3><p>Visão principal que permite entender rapidamente reservas, espaços livres e períodos por acomodação.</p></div></div></article>
+    <article class="shot"><img src="assets/case/02-home-desktop.png" alt="Página inicial do Reserva Fácil"><div class="shot-copy"><div><h3>Home orientada à tarefa</h3><p>O sistema direciona para reservas, documentos e configurações sem transformar a entrada em um painel congestionado.</p></div></div></article>
+    <div class="mobile-row"><article class="shot mobile-shot"><img src="assets/case/04-login-mobile.png" alt="Reserva Fácil em tela mobile"></article><div><h3>Responsivo de verdade</h3><p>A demo também foi desenhada para telas menores. Campos, credenciais e navegação permanecem legíveis sem depender de uma versão separada do sistema.</p></div></div>
+  </div>
+</div></section>
+<section><div class="wrap">
+  <div class="section-head"><small>PRINCIPAIS FLUXOS</small><h2>Mais do que uma tela bonita.</h2><p>O objetivo do case é mostrar capacidade de transformar regras administrativas em um produto utilizável.</p></div>
+  <div class="features">
+    <div class="feature"><b>Reservas e disponibilidade</b><span>Criação, edição, cancelamento, filtros e seleção de datas.</span></div>
+    <div class="feature"><b>Pagamentos e saldos</b><span>Pago, parcial, pendente, isento, saldo positivo, negativo e dívidas.</span></div>
+    <div class="feature"><b>Perfis e histórico</b><span>Hospedagens, pagamentos, ocorrências e pesquisa paginada.</span></div>
+    <div class="feature"><b>Dependentes e descontos</b><span>Período próprio, cálculo de diária e composição de valor.</span></div>
+    <div class="feature"><b>Documentos e impressão</b><span>Prévia de contrato fictício e impressão mensal.</span></div>
+    <div class="feature"><b>Configurações e acessos</b><span>Valores, ciclo de hospedagem, usuários e níveis de acesso.</span></div>
+    <div class="feature"><b>Busca e filtros</b><span>Nome, documento, telefone, setor e apartamento.</span></div>
+    <div class="feature"><b>PT / ES / EN</b><span>Seleção persistente de idioma na própria interface.</span></div>
+    <div class="feature"><b>Leitura e responsividade</b><span>Modo de leitura e adaptação para computador e celular.</span></div>
+  </div>
+</div></section>
+<section class="tech"><div class="wrap">
+  <div class="section-head"><small>ESCOPO TÉCNICO DO CASE</small><h2>Uma demo pública honesta sobre o que demonstra.</h2><p>O objetivo aqui é provar produto, interface e regras de negócio — sem fingir infraestrutura que esta versão pública não possui.</p></div>
+  <div class="tech-grid">
+    <div class="tech-card"><h3>Tecnologia</h3><p>HTML, CSS e JavaScript sem dependências externas. A versão demonstrativa persiste os dados no <code>localStorage</code> do navegador para permitir uma experiência navegável sem expor sistemas privados.</p></div>
+    <div class="tech-card"><h3>Em um projeto contratado</h3><p>O mesmo tipo de interface pode ser conectado a backend, banco de dados, autenticação e infraestrutura conforme o escopo real do cliente.</p></div>
+  </div>
+</div></section>
+<section class="final"><div class="wrap"><div class="box">
+  <h2>Quer transformar um processo em um sistema?</h2>
+  <p>Este case representa o tipo de trabalho que pode ser aplicado a reservas, agendas, cadastros, pagamentos, histórico, estoque, formulários e rotinas administrativas.</p>
+  <a class="btn primary" href="demo/">Abrir Reserva Fácil</a>
+</div></div></section>
+</main>
+<footer><div class="wrap">Reserva Fácil · Case de portfólio com dados fictícios. A versão pública não contém dados ou identidade de organizações reais.</div></footer>
+</body></html>
